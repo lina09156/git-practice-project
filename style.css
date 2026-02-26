@@ -6,7 +6,7 @@
 }
 
 h1 {
-    color: #333;
+    color: blue;
     text-align: center;
 }
 
@@ -18,4 +18,11 @@ p {
 .highlight {
     background-color: yellow;
     padding: 5px;
+}
+
+.button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
 }
